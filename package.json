@@ -1,0 +1,40 @@
+{
+  "name": "aisles-beauty",
+  "version": "1.0.5",
+  "description": "Aisles Beauty CLI and JavaScript client: makeup, skin care and fragrance, with prices across stores, from aislesinventory-beauty.com. Read-only, no key.",
+  "homepage": "https://aislesinventory-beauty.com/developers",
+  "license": "MIT",
+  "author": "Aisles Beauty (https://aislesinventory-beauty.com)",
+  "keywords": [
+    "aisles-beauty",
+    "aisles",
+    "aisles-inventory",
+    "cli",
+    "sdk",
+    "in-stock",
+    "shopping"
+  ],
+  "type": "commonjs",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "aisles-beauty": "bin/aisles.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "bugs": {
+    "url": "https://github.com/aislesinventory/aislesinventory-beauty/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aislesinventory/aislesinventory-beauty.git"
+  }
+}

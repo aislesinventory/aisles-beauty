@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aisles-beauty",
+  "version": "1.0.5",
+  "description": "Aisles Beauty: makeup, skin care and fragrance, with prices across stores, through the site's MCP server (https://aislesinventory-beauty.com/mcp) and the aisles-beauty CLI. Read-only, no key.",
+  "author": {
+    "name": "Aisles Inc.",
+    "url": "https://aislesinventory-beauty.com"
+  },
+  "homepage": "https://aislesinventory-beauty.com/developers",
+  "repository": "https://github.com/aislesinventory/aislesinventory-beauty",
+  "license": "MIT",
+  "keywords": [
+    "aisles-beauty",
+    "aisles",
+    "in-stock",
+    "shopping",
+    "mcp"
+  ]
+}
